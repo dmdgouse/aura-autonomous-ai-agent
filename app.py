@@ -13,7 +13,7 @@ from google.genai import types
 
 # --------------------------- App configuration ---------------------------
 st.set_page_config(page_title="AURA | Autonomous AI Agent", page_icon="🧠", layout="wide")
-MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
+MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
 SUPERVISOR_INSTRUCTIONS = """
 You are AURA, an advanced autonomous AI task agent.
